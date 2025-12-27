@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.examly.springapp.SpringappApplicationTests" time="6.751" tests="62" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\sanja\Downloads\Home Loan Managament System\homeloan\springapp\target\test-classes;C:\Users\sanja\Downloads\Home Loan Managament System\homeloan\springapp\target\classes;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.0.1\spring-boot-starter-data-jpa-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-aop\3.0.1\spring-boot-starter-aop-3.0.1.jar;C:\Users\sanja\.m2\repository\org\aspectj\aspectjweaver\1.9.19\aspectjweaver-1.9.19.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.0.1\spring-boot-starter-jdbc-3.0.1.jar;C:\Users\sanja\.m2\repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-jdbc\6.0.3\spring-jdbc-6.0.3.jar;C:\Users\sanja\.m2\repository\org\hibernate\orm\hibernate-core\6.1.6.Final\hibernate-core-6.1.6.Final.jar;C:\Users\sanja\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\sanja\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\sanja\.m2\repository\org\jboss\logging\jboss-logging\3.5.0.Final\jboss-logging-3.5.0.Final.jar;C:\Users\sanja\.m2\repository\org\hibernate\common\hibernate-commons-annotations\6.0.2.Final\hibernate-commons-annotations-6.0.2.Final.jar;C:\Users\sanja\.m2\repository\org\jboss\jandex\2.4.2.Final\jandex-2.4.2.Final.jar;C:\Users\sanja\.m2\repository\com\fasterxml\classmate\1.5.1\classmate-1.5.1.jar;C:\Users\sanja\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.1\jaxb-runtime-4.0.1.jar;C:\Users\sanja\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.1\jaxb-core-4.0.1.jar;C:\Users\sanja\.m2\repository\org\eclipse\angus\angus-activation\1.0.0\angus-activation-1.0.0.jar;C:\Users\sanja\.m2\repository\org\glassfish\jaxb\txw2\4.0.1\txw2-4.0.1.jar;C:\Users\sanja\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.1\istack-commons-runtime-4.1.1.jar;C:\Users\sanja\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.0\jakarta.inject-api-2.0.0.jar;C:\Users\sanja\.m2\repository\org\antlr\antlr4-runtime\4.10.1\antlr4-runtime-4.10.1.jar;C:\Users\sanja\.m2\repository\org\springframework\data\spring-data-jpa\3.0.0\spring-data-jpa-3.0.0.jar;C:\Users\sanja\.m2\repository\org\springframework\data\spring-data-commons\3.0.0\spring-data-commons-3.0.0.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-orm\6.0.3\spring-orm-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-context\6.0.3\spring-context-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-tx\6.0.3\spring-tx-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-beans\6.0.3\spring-beans-6.0.3.jar;C:\Users\sanja\.m2\repository\org\slf4j\slf4j-api\2.0.6\slf4j-api-2.0.6.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-aspects\6.0.3\spring-aspects-6.0.3.jar;C:\Users\sanja\.m2\repository\com\h2database\h2\2.1.214\h2-2.1.214.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter\3.0.1\spring-boot-starter-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot\3.0.1\spring-boot-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.0.1\spring-boot-autoconfigure-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.0.1\spring-boot-starter-logging-3.0.1.jar;C:\Users\sanja\.m2\repository\ch\qos\logback\logback-classic\1.4.5\logback-classic-1.4.5.jar;C:\Users\sanja\.m2\repository\ch\qos\logback\logback-core\1.4.5\logback-core-1.4.5.jar;C:\Users\sanja\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.19.0\log4j-to-slf4j-2.19.0.jar;C:\Users\sanja\.m2\repository\org\apache\logging\log4j\log4j-api\2.19.0\log4j-api-2.19.0.jar;C:\Users\sanja\.m2\repository\org\slf4j\jul-to-slf4j\2.0.6\jul-to-slf4j-2.0.6.jar;C:\Users\sanja\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-core\6.0.3\spring-core-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-jcl\6.0.3\spring-jcl-6.0.3.jar;C:\Users\sanja\.m2\repository\org\yaml\snakeyaml\1.33\snakeyaml-1.33.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.0.1\spring-boot-starter-web-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.0.1\spring-boot-starter-json-3.0.1.jar;C:\Users\sanja\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.14.1\jackson-databind-2.14.1.jar;C:\Users\sanja\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.14.1\jackson-annotations-2.14.1.jar;C:\Users\sanja\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.14.1\jackson-core-2.14.1.jar;C:\Users\sanja\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.14.1\jackson-datatype-jdk8-2.14.1.jar;C:\Users\sanja\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.14.1\jackson-datatype-jsr310-2.14.1.jar;C:\Users\sanja\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.14.1\jackson-module-parameter-names-2.14.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.0.1\spring-boot-starter-tomcat-3.0.1.jar;C:\Users\sanja\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.4\tomcat-embed-core-10.1.4.jar;C:\Users\sanja\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.4\tomcat-embed-el-10.1.4.jar;C:\Users\sanja\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.4\tomcat-embed-websocket-10.1.4.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-web\6.0.3\spring-web-6.0.3.jar;C:\Users\sanja\.m2\repository\io\micrometer\micrometer-observation\1.10.2\micrometer-observation-1.10.2.jar;C:\Users\sanja\.m2\repository\io\micrometer\micrometer-commons\1.10.2\micrometer-commons-1.10.2.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-webmvc\6.0.3\spring-webmvc-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-expression\6.0.3\spring-expression-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-devtools\3.0.1\spring-boot-devtools-3.0.1.jar;C:\Users\sanja\.m2\repository\com\mysql\mysql-connector-j\8.0.32\mysql-connector-j-8.0.32.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-security\3.0.1\spring-boot-starter-security-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-aop\6.0.3\spring-aop-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\security\spring-security-config\6.0.1\spring-security-config-6.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\security\spring-security-core\6.0.1\spring-security-core-6.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\security\spring-security-crypto\6.0.1\spring-security-crypto-6.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\security\spring-security-web\6.0.1\spring-security-web-6.0.1.jar;C:\Users\sanja\.m2\repository\org\projectlombok\lombok\1.18.24\lombok-1.18.24.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.0.1\spring-boot-starter-test-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-test\3.0.1\spring-boot-test-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.0.1\spring-boot-test-autoconfigure-3.0.1.jar;C:\Users\sanja\.m2\repository\com\jayway\jsonpath\json-path\2.7.0\json-path-2.7.0.jar;C:\Users\sanja\.m2\repository\net\minidev\json-smart\2.4.8\json-smart-2.4.8.jar;C:\Users\sanja\.m2\repository\net\minidev\accessors-smart\2.4.8\accessors-smart-2.4.8.jar;C:\Users\sanja\.m2\repository\org\ow2\asm\asm\9.1\asm-9.1.jar;C:\Users\sanja\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.0\jakarta.xml.bind-api-4.0.0.jar;C:\Users\sanja\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.0\jakarta.activation-api-2.1.0.jar;C:\Users\sanja\.m2\repository\org\assertj\assertj-core\3.23.1\assertj-core-3.23.1.jar;C:\Users\sanja\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\sanja\.m2\repository\org\junit\jupiter\junit-jupiter\5.9.1\junit-jupiter-5.9.1.jar;C:\Users\sanja\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.9.1\junit-jupiter-params-5.9.1.jar;C:\Users\sanja\.m2\repository\org\mockito\mockito-junit-jupiter\4.8.1\mockito-junit-jupiter-4.8.1.jar;C:\Users\sanja\.m2\repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;C:\Users\sanja\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-test\6.0.3\spring-test-6.0.3.jar;C:\Users\sanja\.m2\repository\org\xmlunit\xmlunit-core\2.9.0\xmlunit-core-2.9.0.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-mail\2.6.3\spring-boot-starter-mail-2.6.3.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-context-support\6.0.3\spring-context-support-6.0.3.jar;C:\Users\sanja\.m2\repository\com\sun\mail\jakarta.mail\1.6.7\jakarta.mail-1.6.7.jar;C:\Users\sanja\.m2\repository\com\sun\activation\jakarta.activation\1.2.1\jakarta.activation-1.2.1.jar;C:\Users\sanja\.m2\repository\org\junit\vintage\junit-vintage-engine\5.9.1\junit-vintage-engine-5.9.1.jar;C:\Users\sanja\.m2\repository\org\junit\platform\junit-platform-engine\1.9.1\junit-platform-engine-1.9.1.jar;C:\Users\sanja\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\sanja\.m2\repository\org\junit\platform\junit-platform-commons\1.9.1\junit-platform-commons-1.9.1.jar;C:\Users\sanja\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\sanja\.m2\repository\org\mockito\mockito-core\4.8.1\mockito-core-4.8.1.jar;C:\Users\sanja\.m2\repository\net\bytebuddy\byte-buddy\1.12.20\byte-buddy-1.12.20.jar;C:\Users\sanja\.m2\repository\net\bytebuddy\byte-buddy-agent\1.12.20\byte-buddy-agent-1.12.20.jar;C:\Users\sanja\.m2\repository\org\objenesis\objenesis\3.2\objenesis-3.2.jar;C:\Users\sanja\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.9.1\junit-jupiter-engine-5.9.1.jar;C:\Users\sanja\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.1\junit-jupiter-api-5.9.1.jar;C:\Users\sanja\.m2\repository\junit\junit\4.12\junit-4.12.jar;C:\Users\sanja\.m2\repository\org\hamcrest\hamcrest-core\2.2\hamcrest-core-2.2.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\sanja\AppData\Local\Temp\surefire15978947828294651058\surefirebooter14890258264047564076.jar C:\Users\sanja\AppData\Local\Temp\surefire15978947828294651058 2025-12-27T21-17-00_983-jvmRun1 surefire11410453058450458844tmp surefire_014045210538155529533tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\sanja\Downloads\Home Loan Managament System\homeloan\springapp\target\test-classes;C:\Users\sanja\Downloads\Home Loan Managament System\homeloan\springapp\target\classes;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.0.1\spring-boot-starter-data-jpa-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-aop\3.0.1\spring-boot-starter-aop-3.0.1.jar;C:\Users\sanja\.m2\repository\org\aspectj\aspectjweaver\1.9.19\aspectjweaver-1.9.19.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.0.1\spring-boot-starter-jdbc-3.0.1.jar;C:\Users\sanja\.m2\repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-jdbc\6.0.3\spring-jdbc-6.0.3.jar;C:\Users\sanja\.m2\repository\org\hibernate\orm\hibernate-core\6.1.6.Final\hibernate-core-6.1.6.Final.jar;C:\Users\sanja\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\sanja\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\sanja\.m2\repository\org\jboss\logging\jboss-logging\3.5.0.Final\jboss-logging-3.5.0.Final.jar;C:\Users\sanja\.m2\repository\org\hibernate\common\hibernate-commons-annotations\6.0.2.Final\hibernate-commons-annotations-6.0.2.Final.jar;C:\Users\sanja\.m2\repository\org\jboss\jandex\2.4.2.Final\jandex-2.4.2.Final.jar;C:\Users\sanja\.m2\repository\com\fasterxml\classmate\1.5.1\classmate-1.5.1.jar;C:\Users\sanja\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.1\jaxb-runtime-4.0.1.jar;C:\Users\sanja\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.1\jaxb-core-4.0.1.jar;C:\Users\sanja\.m2\repository\org\eclipse\angus\angus-activation\1.0.0\angus-activation-1.0.0.jar;C:\Users\sanja\.m2\repository\org\glassfish\jaxb\txw2\4.0.1\txw2-4.0.1.jar;C:\Users\sanja\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.1\istack-commons-runtime-4.1.1.jar;C:\Users\sanja\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.0\jakarta.inject-api-2.0.0.jar;C:\Users\sanja\.m2\repository\org\antlr\antlr4-runtime\4.10.1\antlr4-runtime-4.10.1.jar;C:\Users\sanja\.m2\repository\org\springframework\data\spring-data-jpa\3.0.0\spring-data-jpa-3.0.0.jar;C:\Users\sanja\.m2\repository\org\springframework\data\spring-data-commons\3.0.0\spring-data-commons-3.0.0.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-orm\6.0.3\spring-orm-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-context\6.0.3\spring-context-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-tx\6.0.3\spring-tx-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-beans\6.0.3\spring-beans-6.0.3.jar;C:\Users\sanja\.m2\repository\org\slf4j\slf4j-api\2.0.6\slf4j-api-2.0.6.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-aspects\6.0.3\spring-aspects-6.0.3.jar;C:\Users\sanja\.m2\repository\com\h2database\h2\2.1.214\h2-2.1.214.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter\3.0.1\spring-boot-starter-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot\3.0.1\spring-boot-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.0.1\spring-boot-autoconfigure-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.0.1\spring-boot-starter-logging-3.0.1.jar;C:\Users\sanja\.m2\repository\ch\qos\logback\logback-classic\1.4.5\logback-classic-1.4.5.jar;C:\Users\sanja\.m2\repository\ch\qos\logback\logback-core\1.4.5\logback-core-1.4.5.jar;C:\Users\sanja\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.19.0\log4j-to-slf4j-2.19.0.jar;C:\Users\sanja\.m2\repository\org\apache\logging\log4j\log4j-api\2.19.0\log4j-api-2.19.0.jar;C:\Users\sanja\.m2\repository\org\slf4j\jul-to-slf4j\2.0.6\jul-to-slf4j-2.0.6.jar;C:\Users\sanja\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-core\6.0.3\spring-core-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-jcl\6.0.3\spring-jcl-6.0.3.jar;C:\Users\sanja\.m2\repository\org\yaml\snakeyaml\1.33\snakeyaml-1.33.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.0.1\spring-boot-starter-web-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.0.1\spring-boot-starter-json-3.0.1.jar;C:\Users\sanja\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.14.1\jackson-databind-2.14.1.jar;C:\Users\sanja\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.14.1\jackson-annotations-2.14.1.jar;C:\Users\sanja\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.14.1\jackson-core-2.14.1.jar;C:\Users\sanja\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.14.1\jackson-datatype-jdk8-2.14.1.jar;C:\Users\sanja\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.14.1\jackson-datatype-jsr310-2.14.1.jar;C:\Users\sanja\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.14.1\jackson-module-parameter-names-2.14.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.0.1\spring-boot-starter-tomcat-3.0.1.jar;C:\Users\sanja\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.4\tomcat-embed-core-10.1.4.jar;C:\Users\sanja\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.4\tomcat-embed-el-10.1.4.jar;C:\Users\sanja\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.4\tomcat-embed-websocket-10.1.4.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-web\6.0.3\spring-web-6.0.3.jar;C:\Users\sanja\.m2\repository\io\micrometer\micrometer-observation\1.10.2\micrometer-observation-1.10.2.jar;C:\Users\sanja\.m2\repository\io\micrometer\micrometer-commons\1.10.2\micrometer-commons-1.10.2.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-webmvc\6.0.3\spring-webmvc-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-expression\6.0.3\spring-expression-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-devtools\3.0.1\spring-boot-devtools-3.0.1.jar;C:\Users\sanja\.m2\repository\com\mysql\mysql-connector-j\8.0.32\mysql-connector-j-8.0.32.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-security\3.0.1\spring-boot-starter-security-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-aop\6.0.3\spring-aop-6.0.3.jar;C:\Users\sanja\.m2\repository\org\springframework\security\spring-security-config\6.0.1\spring-security-config-6.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\security\spring-security-core\6.0.1\spring-security-core-6.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\security\spring-security-crypto\6.0.1\spring-security-crypto-6.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\security\spring-security-web\6.0.1\spring-security-web-6.0.1.jar;C:\Users\sanja\.m2\repository\org\projectlombok\lombok\1.18.24\lombok-1.18.24.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.0.1\spring-boot-starter-test-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-test\3.0.1\spring-boot-test-3.0.1.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.0.1\spring-boot-test-autoconfigure-3.0.1.jar;C:\Users\sanja\.m2\repository\com\jayway\jsonpath\json-path\2.7.0\json-path-2.7.0.jar;C:\Users\sanja\.m2\repository\net\minidev\json-smart\2.4.8\json-smart-2.4.8.jar;C:\Users\sanja\.m2\repository\net\minidev\accessors-smart\2.4.8\accessors-smart-2.4.8.jar;C:\Users\sanja\.m2\repository\org\ow2\asm\asm\9.1\asm-9.1.jar;C:\Users\sanja\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.0\jakarta.xml.bind-api-4.0.0.jar;C:\Users\sanja\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.0\jakarta.activation-api-2.1.0.jar;C:\Users\sanja\.m2\repository\org\assertj\assertj-core\3.23.1\assertj-core-3.23.1.jar;C:\Users\sanja\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\sanja\.m2\repository\org\junit\jupiter\junit-jupiter\5.9.1\junit-jupiter-5.9.1.jar;C:\Users\sanja\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.9.1\junit-jupiter-params-5.9.1.jar;C:\Users\sanja\.m2\repository\org\mockito\mockito-junit-jupiter\4.8.1\mockito-junit-jupiter-4.8.1.jar;C:\Users\sanja\.m2\repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;C:\Users\sanja\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-test\6.0.3\spring-test-6.0.3.jar;C:\Users\sanja\.m2\repository\org\xmlunit\xmlunit-core\2.9.0\xmlunit-core-2.9.0.jar;C:\Users\sanja\.m2\repository\org\springframework\boot\spring-boot-starter-mail\2.6.3\spring-boot-starter-mail-2.6.3.jar;C:\Users\sanja\.m2\repository\org\springframework\spring-context-support\6.0.3\spring-context-support-6.0.3.jar;C:\Users\sanja\.m2\repository\com\sun\mail\jakarta.mail\1.6.7\jakarta.mail-1.6.7.jar;C:\Users\sanja\.m2\repository\com\sun\activation\jakarta.activation\1.2.1\jakarta.activation-1.2.1.jar;C:\Users\sanja\.m2\repository\org\junit\vintage\junit-vintage-engine\5.9.1\junit-vintage-engine-5.9.1.jar;C:\Users\sanja\.m2\repository\org\junit\platform\junit-platform-engine\1.9.1\junit-platform-engine-1.9.1.jar;C:\Users\sanja\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\sanja\.m2\repository\org\junit\platform\junit-platform-commons\1.9.1\junit-platform-commons-1.9.1.jar;C:\Users\sanja\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\sanja\.m2\repository\org\mockito\mockito-core\4.8.1\mockito-core-4.8.1.jar;C:\Users\sanja\.m2\repository\net\bytebuddy\byte-buddy\1.12.20\byte-buddy-1.12.20.jar;C:\Users\sanja\.m2\repository\net\bytebuddy\byte-buddy-agent\1.12.20\byte-buddy-agent-1.12.20.jar;C:\Users\sanja\.m2\repository\org\objenesis\objenesis\3.2\objenesis-3.2.jar;C:\Users\sanja\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.9.1\junit-jupiter-engine-5.9.1.jar;C:\Users\sanja\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.1\junit-jupiter-api-5.9.1.jar;C:\Users\sanja\.m2\repository\junit\junit\4.12\junit-4.12.jar;C:\Users\sanja\.m2\repository\org\hamcrest\hamcrest-core\2.2\hamcrest-core-2.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\sanja"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\sanja\Downloads\Home Loan Managament System\homeloan\springapp"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="windows-1252"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="C:\Users\sanja\AppData\Local\Temp\surefire15978947828294651058\surefirebooter14890258264047564076.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.17+10"/>
+    <property name="user.name" value="sanja"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-17.0.17+10"/>
+    <property name="LOG_FILE" value="logs/aop.log"/>
+    <property name="localRepository" value="C:\Users\sanja\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\sanja\AppData\Local\Temp\"/>
+    <property name="com.zaxxer.hikari.pool_number" value="1"/>
+    <property name="java.version" value="17.0.17"/>
+    <property name="user.dir" value="C:\Users\sanja\Downloads\Home Loan Managament System\homeloan\springapp"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="20272"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="CONSOLE_LOG_CHARSET" value="windows-1252"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\sanja\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\sanja\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\Java\jdk-24\bin;C:\apache-maven-3.9.12-bin\apache-maven-3.9.12\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\sanja\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\sanja\AppData\Local\Programs\Python\Python312\;C:\Users\sanja\AppData\Local\Programs\Python\Launcher\;C:\Users\sanja\AppData\Local\Microsoft\WindowsApps;C:\Users\sanja\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\sanja\AppData\Roaming\npm;c:\Users\sanja\.vscode\extensions\vscjava.vscode-java-debug-0.58.4\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.17+10"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="Day3_test_Controller_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.254">
+    <system-out><![CDATA[21:17:02.326 [main] DEBUG org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Neither @ContextConfiguration nor @ContextHierarchy found for test class [SpringappApplicationTests]: using SpringBootContextLoader
+21:17:02.329 [main] DEBUG org.springframework.test.context.support.AbstractContextLoader - Could not detect default resource locations for test class [com.examly.springapp.SpringappApplicationTests]: no resource found for suffixes {-context.xml, Context.groovy}.
+21:17:02.330 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.examly.springapp.SpringappApplicationTests]: SpringappApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:17:02.370 [main] DEBUG org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Using ContextCustomizers for test class [SpringappApplicationTests]: [ImportsContextCustomizer, ExcludeFilterContextCustomizer, DuplicateJsonObjectContextCustomizer, MockitoContextCustomizer, TestRestTemplateContextCustomizer, DisableObservabilityContextCustomizer, PropertyMappingContextCustomizer, Customizer]
+21:17:02.458 [main] DEBUG org.springframework.context.annotation.ClassPathScanningCandidateComponentProvider - Identified candidate component class: file [C:\Users\sanja\Downloads\Home Loan Managament System\homeloan\springapp\target\classes\com\examly\springapp\SpringappApplication.class]
+21:17:02.460 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.examly.springapp.SpringappApplication for test class com.examly.springapp.SpringappApplicationTests
+21:17:02.580 [main] DEBUG org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Using TestExecutionListeners for test class [SpringappApplicationTests]: [ServletTestExecutionListener, DirtiesContextBeforeModesTestExecutionListener, ApplicationEventsTestExecutionListener, MockitoTestExecutionListener, DependencyInjectionTestExecutionListener, DirtiesContextTestExecutionListener, TransactionalTestExecutionListener, SqlScriptsTestExecutionListener, EventPublishingTestExecutionListener, ResetMocksTestExecutionListener, RestDocsTestExecutionListener, MockRestServiceServerResetTestExecutionListener, MockMvcPrintOnlyOnFailureTestExecutionListener, WebDriverTestExecutionListener, MockWebServiceServerTestExecutionListener]
+21:17:02.583 [main] DEBUG org.springframework.test.context.support.AbstractDirtiesContextTestExecutionListener - Before test class: class [SpringappApplicationTests], class annotated with @DirtiesContext [false] with mode [null]
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.0.1)
+
+2025-12-27T21:17:02.974+05:30  INFO 20272 --- [           main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 20272 (started by sanja in C:\Users\sanja\Downloads\Home Loan Managament System\homeloan\springapp)
+2025-12-27T21:17:02.976+05:30  INFO 20272 --- [           main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T21:17:03.697+05:30  INFO 20272 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T21:17:03.787+05:30  INFO 20272 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 81 ms. Found 4 JPA repository interfaces.
+2025-12-27T21:17:04.480+05:30  INFO 20272 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T21:17:04.550+05:30  INFO 20272 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-12-27T21:17:04.752+05:30  WARN 20272 --- [           main] org.hibernate.orm.deprecation            : HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-12-27T21:17:04.962+05:30  INFO 20272 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T21:17:05.180+05:30  INFO 20272 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4b508371
+2025-12-27T21:17:05.183+05:30  INFO 20272 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T21:17:05.206+05:30  INFO 20272 --- [           main] SQL dialect                              : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2025-12-27T21:17:05.206+05:30  WARN 20272 --- [           main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+Hibernate: drop table if exists customer
+Hibernate: drop table if exists guarantor
+Hibernate: drop table if exists loan
+Hibernate: drop table if exists loan_type
+Hibernate: drop table if exists payment
+Hibernate: create table customer (customer_id bigint not null auto_increment, address varchar(255), credit_score float(53) not null, email varchar(255), name varchar(255), phone_number varchar(255), primary key (customer_id)) engine=InnoDB
+Hibernate: create table guarantor (id bigint not null, name varchar(255), primary key (id)) engine=InnoDB
+Hibernate: create table loan (loan_id bigint not null auto_increment, interest_rate float(53) not null, loan_amount float(53) not null, status varchar(255), tenure_months integer not null, primary key (loan_id)) engine=InnoDB
+Hibernate: create table loan_type (id bigint not null auto_increment, interest_rate float(53) not null, tenure_months integer not null, type_name varchar(255), primary key (id)) engine=InnoDB
+Hibernate: create table payment (id bigint not null, amount_paid float(53), primary key (id)) engine=InnoDB
+2025-12-27T21:17:06.192+05:30  INFO 20272 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-12-27T21:17:06.209+05:30  INFO 20272 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T21:17:06.802+05:30  WARN 20272 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T21:17:06.854+05:30  WARN 20272 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 9f61fbd3-6a62-460f-93e1-5e3fbbccf35c
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-12-27T21:17:07.008+05:30  INFO 20272 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@47400608, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@374bf34b, org.springframework.security.web.context.SecurityContextHolderFilter@45f6181a, org.springframework.security.web.header.HeaderWriterFilter@40239b34, org.springframework.security.web.authentication.logout.LogoutFilter@65234a9, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7e0941cc, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@f26cd76, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@67aaf882, org.springframework.security.web.access.ExceptionTranslationFilter@11771fd6, org.springframework.security.web.access.intercept.AuthorizationFilter@7ed5cc8c]
+2025-12-27T21:17:07.706+05:30  INFO 20272 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T21:17:07.707+05:30  INFO 20272 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T21:17:07.708+05:30  INFO 20272 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-27T21:17:07.736+05:30  INFO 20272 --- [           main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 5.108 seconds (process running for 6.239)
+]]></system-out>
+  </testcase>
+  <testcase name="Day3_test_Model_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.005"/>
+  <testcase name="Day3_test_Service_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day3_test_Repository_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day4_test_CustomerModel_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day4_test_LoanTypeModel_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day4_test_Loan_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day4_test_Payment_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day4_test_Guarantor_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day4_test_Loan_Has_Entity_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="test_Loan_Has_Id_Annotation_On_Field" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day5_testCustomerRepo_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day5_testLoanTypeRepo_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day5_testLoanRepo_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day5_testGuarantorRepo_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day5_test_LoanRepo_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day5_test_CustomerRepo_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day5_test_GuarantorRepo_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day6_test_CustomerController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day6_test_LoanController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_CustomerController_Has_PostMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day6_test_CustomerController_Has_GetMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day6_test_CustomerController_Has_PutMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_CustomerController_Has_DeleteMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_testCreateCustomer_NoBody_StatusBadRequest" classname="com.examly.springapp.SpringappApplicationTests" time="0.144"/>
+  <testcase name="Day7_test_CustomerController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day7_test_CustomerController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day7_test_LoanController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day7_test_LoanTypeController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day7_test_LoanController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day7_test_LoanTypeController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day7_test_PaymentController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day8_test_CustomerService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_test_LoanTypeService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_test_LoanService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_testAddCustomer" classname="com.examly.springapp.SpringappApplicationTests" time="0.078">
+    <system-out><![CDATA[2025-12-27T21:17:08.312+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Customer com.examly.springapp.service.CustomerService.addCustomer(Customer) | Result: com.examly.springapp.model.Customer@14a488ed
+]]></system-out>
+  </testcase>
+  <testcase name="Day8_testGetAllCustomers" classname="com.examly.springapp.SpringappApplicationTests" time="0.011">
+    <system-out><![CDATA[2025-12-27T21:17:08.367+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: List com.examly.springapp.service.CustomerService.getAllCustomers() | Result: [com.examly.springapp.model.Customer@14a488ed]
+]]></system-out>
+  </testcase>
+  <testcase name="Day8_testGetCustomerById" classname="com.examly.springapp.SpringappApplicationTests" time="0.015">
+    <system-out><![CDATA[2025-12-27T21:17:08.383+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Customer com.examly.springapp.service.CustomerService.getCustomerById(Long) | Result: com.examly.springapp.model.Customer@14a488ed
+]]></system-out>
+  </testcase>
+  <testcase name="Day8_testUpdateCustomer" classname="com.examly.springapp.SpringappApplicationTests" time="0.008">
+    <system-out><![CDATA[2025-12-27T21:17:08.397+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Customer com.examly.springapp.service.CustomerService.updateCustomer(Long,Customer) | Result: com.examly.springapp.model.Customer@16bbb59c
+]]></system-out>
+  </testcase>
+  <testcase name="Day9_testPagination_PageNumberApplied" classname="com.examly.springapp.SpringappApplicationTests" time="0.028">
+    <system-out><![CDATA[2025-12-27T21:17:08.412+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Page com.examly.springapp.service.CustomerService.getAllCustomersPaged(int,int) | Result: Page 1 of 1 containing com.examly.springapp.model.Customer instances
+]]></system-out>
+  </testcase>
+  <testcase name="Day9_testPagination_PageSizeApplied" classname="com.examly.springapp.SpringappApplicationTests" time="0.007">
+    <system-out><![CDATA[2025-12-27T21:17:08.434+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Page com.examly.springapp.service.CustomerService.getAllCustomersPaged(int,int) | Result: Page 2 of 1 containing UNKNOWN instances
+]]></system-out>
+  </testcase>
+  <testcase name="Day9_testPagination_SortingPresent" classname="com.examly.springapp.SpringappApplicationTests" time="0.02">
+    <system-out><![CDATA[2025-12-27T21:17:08.444+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Page com.examly.springapp.service.CustomerService.getAllCustomersPaged(int,int) | Result: Page 1 of 1 containing com.examly.springapp.model.Customer instances
+]]></system-out>
+  </testcase>
+  <testcase name="Day9_testPagination_ContentArrayExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.006">
+    <system-out><![CDATA[2025-12-27T21:17:08.464+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Page com.examly.springapp.service.CustomerService.getAllCustomersPaged(int,int) | Result: Page 1 of 1 containing com.examly.springapp.model.Customer instances
+]]></system-out>
+  </testcase>
+  <testcase name="Day9_testPagination_TotalElementsExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.01">
+    <system-out><![CDATA[2025-12-27T21:17:08.474+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Page com.examly.springapp.service.CustomerService.getAllCustomersPaged(int,int) | Result: Page 1 of 1 containing com.examly.springapp.model.Customer instances
+]]></system-out>
+  </testcase>
+  <testcase name="Day9_testPagination_TotalPagesExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
+    <system-out><![CDATA[2025-12-27T21:17:08.482+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Page com.examly.springapp.service.CustomerService.getAllCustomersPaged(int,int) | Result: Page 1 of 1 containing com.examly.springapp.model.Customer instances
+]]></system-out>
+  </testcase>
+  <testcase name="Day10_testAddLoanType" classname="com.examly.springapp.SpringappApplicationTests" time="0.094">
+    <system-out><![CDATA[Hibernate: insert into loan_type (interest_rate, tenure_months, type_name) values (?, ?, ?)
+2025-12-27T21:17:08.576+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: LoanType com.examly.springapp.service.LoanTypeService.addLoanType(LoanType) | Result: com.examly.springapp.model.LoanType@5c7876e1
+]]></system-out>
+  </testcase>
+  <testcase name="Day10_testGetAllLoanTypes" classname="com.examly.springapp.SpringappApplicationTests" time="0.106">
+    <system-out><![CDATA[Hibernate: select l1_0.id,l1_0.interest_rate,l1_0.tenure_months,l1_0.type_name from loan_type l1_0
+2025-12-27T21:17:08.684+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: List com.examly.springapp.service.LoanTypeService.getAllLoanTypes() | Result: [com.examly.springapp.model.LoanType@680408ac]
+]]></system-out>
+  </testcase>
+  <testcase name="Day10_testUpdateLoanType" classname="com.examly.springapp.SpringappApplicationTests" time="0.041">
+    <system-out><![CDATA[Hibernate: select l1_0.id,l1_0.interest_rate,l1_0.tenure_months,l1_0.type_name from loan_type l1_0 where l1_0.id=?
+Hibernate: update loan_type set interest_rate=?, tenure_months=?, type_name=? where id=?
+2025-12-27T21:17:08.726+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: LoanType com.examly.springapp.service.LoanTypeService.updateLoanType(Long,LoanType) | Result: com.examly.springapp.model.LoanType@5f67ff3e
+]]></system-out>
+  </testcase>
+  <testcase name="Day10_testAddLoan" classname="com.examly.springapp.SpringappApplicationTests" time="0.018">
+    <system-out><![CDATA[Hibernate: insert into loan (interest_rate, loan_amount, status, tenure_months) values (?, ?, ?, ?)
+2025-12-27T21:17:08.745+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Loan com.examly.springapp.service.LoanService.addLoan(Loan) | Result: com.examly.springapp.model.Loan@6d43c881
+]]></system-out>
+  </testcase>
+  <testcase name="Day10_testGetAllLoans" classname="com.examly.springapp.SpringappApplicationTests" time="0.015">
+    <system-out><![CDATA[Hibernate: select l1_0.loan_id,l1_0.interest_rate,l1_0.loan_amount,l1_0.status,l1_0.tenure_months from loan l1_0
+2025-12-27T21:17:08.761+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: List com.examly.springapp.service.LoanService.getAllLoans() | Result: [com.examly.springapp.model.Loan@118cbb26]
+]]></system-out>
+  </testcase>
+  <testcase name="Day10_testGetLoanById" classname="com.examly.springapp.SpringappApplicationTests" time="0.012">
+    <system-out><![CDATA[Hibernate: select l1_0.loan_id,l1_0.interest_rate,l1_0.loan_amount,l1_0.status,l1_0.tenure_months from loan l1_0 where l1_0.loan_id=?
+2025-12-27T21:17:08.772+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Loan com.examly.springapp.service.LoanService.getLoanById(Long) | Result: com.examly.springapp.model.Loan@2aaed928
+]]></system-out>
+  </testcase>
+  <testcase name="Day10_testUpdateLoan" classname="com.examly.springapp.SpringappApplicationTests" time="0.015">
+    <system-out><![CDATA[Hibernate: select l1_0.loan_id,l1_0.interest_rate,l1_0.loan_amount,l1_0.status,l1_0.tenure_months from loan l1_0 where l1_0.loan_id=?
+Hibernate: update loan set interest_rate=?, loan_amount=?, status=?, tenure_months=? where loan_id=?
+2025-12-27T21:17:08.790+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Loan com.examly.springapp.service.LoanService.updateLoan(Long,Loan) | Result: com.examly.springapp.model.Loan@35e0d91e
+]]></system-out>
+  </testcase>
+  <testcase name="Day11_testGetLoansByStatus" classname="com.examly.springapp.SpringappApplicationTests" time="0.018">
+    <system-out><![CDATA[Hibernate: select l1_0.loan_id,l1_0.interest_rate,l1_0.loan_amount,l1_0.status,l1_0.tenure_months from loan l1_0
+2025-12-27T21:17:08.809+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: List com.examly.springapp.service.LoanService.getLoansByStatus(String) | Result: [com.examly.springapp.model.Loan@3f89d36c]
+]]></system-out>
+  </testcase>
+  <testcase name="Day12_testGetCustomerByEmail" classname="com.examly.springapp.SpringappApplicationTests" time="0.022">
+    <system-out><![CDATA[2025-12-27T21:17:08.817+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: Customer com.examly.springapp.service.CustomerService.getCustomerByEmail(String) | Result: com.examly.springapp.model.Customer@11ce61d1
+]]></system-out>
+  </testcase>
+  <testcase name="Day12_testGetCustomersByCreditScore" classname="com.examly.springapp.SpringappApplicationTests" time="0.008">
+    <system-out><![CDATA[2025-12-27T21:17:08.842+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: List com.examly.springapp.service.CustomerService.getCustomersByCreditScore(double) | Result: [com.examly.springapp.model.Customer@267d9cc0, com.examly.springapp.model.Customer@14a488ed]
+]]></system-out>
+  </testcase>
+  <testcase name="Day12_testGetLoansByStatus_NotFound" classname="com.examly.springapp.SpringappApplicationTests" time="0.014">
+    <system-out><![CDATA[Hibernate: select l1_0.loan_id,l1_0.interest_rate,l1_0.loan_amount,l1_0.status,l1_0.tenure_months from loan l1_0
+2025-12-27T21:17:08.853+05:30  INFO 20272 --- [           main] com.examly.springapp.aop.LoggingAspect   : Executed: List com.examly.springapp.service.LoanService.getLoansByStatus(String) | Result: []
+]]></system-out>
+  </testcase>
+  <testcase name="Day12_testGetCustomersByCreditScore_NotFound" classname="com.examly.springapp.SpringappApplicationTests" time="0.008"/>
+  <testcase name="Day12_testGetCustomerByEmail_NotFound" classname="com.examly.springapp.SpringappApplicationTests" time="0.011"/>
+  <testcase name="Day13_test_exception_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day13_test_GlobalException_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day14_test_configuration_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day15_testAOPLogFileExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.001"/>
+</testsuite>
